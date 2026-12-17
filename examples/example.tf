@@ -1,5 +1,5 @@
 provider "aws" {
-  region = "us-east-1"
+  region = "ca-central-1"
 }
 
 locals {
@@ -32,7 +32,7 @@ module "subnets" {
   nat_gateway_enabled = true
   name                = local.name
   environment         = local.environment
-  availability_zones  = ["us-east-1a", "us-east-1b"]
+  availability_zones  = ["ca-central-1a", "ca-central-1b"]
   vpc_id              = module.vpc.vpc_id
   type                = "public-private"
   igw_id              = module.vpc.igw_id
